@@ -1,5 +1,7 @@
-## Hi there 👋
+Hi! 
+I'm a CS student at SJSU, learning backend and game development! I'm currently working on Blob's Games upcoming steam release Pier 5411 and my own Transit Management App. 
 
+Feel free to reach out to me at ddecastro470@gmail.com or (707)859-4533
 <!--
 **robyn-decastro/robyn-decastro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
